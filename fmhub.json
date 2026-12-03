@@ -5,7 +5,7 @@
     "ambient"
   ],
   "play": "https://joakimeriksson.github.io/fm1-emu/",
-  "cheat": "https://github.com/jaak-stjaaques/FM1-Surprise/blob/main/docs/OPERATOR-MANUAL.md",
+  "cheat": "https://github.com/jaak-stjaaques/Nautilus/blob/main/docs/OPERATOR-MANUAL.md",
   "image": "docs/screenshots/home.png",
   "color": "#F8A470",
   "sounds": "presets"
