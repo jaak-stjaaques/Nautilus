@@ -525,6 +525,6 @@ static void voices_init(void)
 {
     for (uint32_t k = 0; k < VOICES_MAX; k++) {
         vc[k].seed = 0x1234567u + k * 7919u;
-        for (uint32_t i = 0; i < PARTS; i++) { vc[k].drift_ph[i] = (k * 8u + i) * 0x13579BDu; vc[k].ph[i] = i * 0x2000000u; }
+        for (uint32_t i = 0; i < PARTS; i++) { vc[k].drift_ph[i] = (k * 8u + i) * 20289981u; vc[k].ph[i] = i << 25; }
     }
 }
