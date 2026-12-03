@@ -1,0 +1,41 @@
+# NAUTILUS: a tour. tests/run_host.sh tests/scripts/tour.txt
+# C E G held (ENDLESS STAIR: up a step every 1/4), the stairs by hand (OCT+, OCT-, SELECT), the climb stands still and
+# goes on, RISSET FALL's slide, the Risset arp (FOREVER FASTER), a SPIRAL sequence, the pages.
+500 keys 0x4880
+600 btn 3
+700 keys 0
+4000 shot
+4100 btndown 1
+5600 btnup 1
+5700 btndown 0
+7200 btnup 0
+7300 enc 0 3
+8000 btn 8
+8100 btn 8
+9000 shot
+9100 btn 8
+9200 enc 6 1
+14000 shot
+14100 enc 6 4
+14200 btn 10
+19000 shot
+19100 btn 3
+19200 btn 13
+19300 keys 0x80
+19400 keys 0
+19500 keys 0x4000
+19600 keys 0
+19700 keys 0x800
+19800 keys 0
+19900 btn 13
+20000 enc 4 2
+20100 btn 12
+26000 shot
+26100 btn 12
+26200 btn 6
+26300 btn 4
+26400 btn 5
+26500 btn 2
+26600 btn 7
+27000 shot
+27500 end

@@ -1,0 +1,47 @@
+# The screenshots of docs/screenshots: tests/run_host.sh tests/scripts/shots.txt (NAUTILUS)
+# boot 900, home (C E G held, climbing) 4000, edit 4500, env 5000, lfo 5500, arp (Risset) 8000, seq 11500, fx 12000,
+# glo 12400, barber pole (HOME, SLIDE) 16000
+900 shot
+1000 keys 0x4880
+1100 btn 3
+1200 keys 0
+4000 shot
+4100 btn 6
+4500 shot
+4600 btn 4
+5000 shot
+5100 btn 5
+5200 btn 5
+5500 shot
+5600 btn 10
+5700 btn 10
+5800 enc 4 2
+8000 shot
+8100 btn 10
+8150 btn 3
+8200 btn 13
+8300 keys 0x80
+8400 keys 0
+8500 keys 0x800
+8600 keys 0
+8700 keys 0x4000
+8800 keys 0
+8900 btn 3
+9000 keys 0x10
+9100 keys 0
+9200 btn 13
+9300 enc 4 1
+9400 btn 12
+11500 shot
+11600 btn 12
+11700 btn 2
+12000 shot
+12100 btn 7
+12400 shot
+12500 btn 8
+12600 enc 6 4
+12700 keys 0x4880
+12800 btn 3
+12900 keys 0
+16000 shot
+16100 end
