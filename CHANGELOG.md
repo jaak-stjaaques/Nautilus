@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1
+## 0.0.1
 
 The first NAUTILUS: an instrument that climbs for ever.
 

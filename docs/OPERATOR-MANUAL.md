@@ -1,6 +1,6 @@
 # NAUTILUS operator manual
 
-NAUTILUS 0.1 for the M‑VAVE FM‑1. An instrument that climbs for ever.
+NAUTILUS 0.0.1 for the M‑VAVE FM‑1. An instrument that climbs for ever.
 
 ## The idea in one minute
 

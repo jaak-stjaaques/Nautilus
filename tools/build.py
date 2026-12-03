@@ -63,7 +63,7 @@ SCREEN_NAME = "NAUTILUS"               # the update loader's screen (FM-1, ldr_s
 SCREEN_COLOUR = 0xFE0F              # the nautilus pearl-coral, #F8C078
 FM1_PRODUCT = "FM-1_631711"         # NAUTILUS keeps this identity across releases
 PRODUCT = FM1_PRODUCT
-VERSION = "0.1"                     # APP_VER (a release build: --release X.Y)
+VERSION = "0.0.1"                   # APP_VER (a release build: --release X.Y)
 
 
 def toolchain():

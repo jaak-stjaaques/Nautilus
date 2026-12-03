@@ -40,7 +40,7 @@ fades in at the bottom. A nautilus grows the same way, one chamber after another
 
 [Read the operator manual](docs/OPERATOR-MANUAL.md) · [Credits and licenses](LICENSING.md) · [Changelog](CHANGELOG.md)
 
-**Version 0.1** builds as `nautilus.fwsc` (a tagged release: `nautilus-0.1.fwsc`). The host tests pass. It has **not
+**Version 0.0.1** builds as `nautilus_0.0.1.fwsc` (on the `build` branch). The host tests pass. It has **not
 yet been installed on a physical FM‑1**.
 
 ## Build
