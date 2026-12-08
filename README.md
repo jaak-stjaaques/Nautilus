@@ -10,8 +10,7 @@
 </p>
 
 > [!WARNING]
-> **Not tested on a real FM‑1 yet.** NAUTILUS has only been tested on a computer. Install it on your FM‑1 at your own
-> risk, and keep the stock firmware or another firmware ready to flash back.
+> Tested on a real FM‑1, but use at your own risk.
 
 NAUTILUS is an **instrument that climbs for ever**, for the **M‑VAVE FM‑1**.
 
