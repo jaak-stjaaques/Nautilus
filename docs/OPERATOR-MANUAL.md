@@ -63,7 +63,7 @@ while the stairs climb, OCT− while they fall; each flashes on a step.
 
 ## HOME: the shell
 
-<p align="center"><img src="screenshots/home.png" width="320" alt="The HOME page"></p>
+<p align="center"><img src="screenshots/home.png" width="320" alt="The HOME page"> <img src="screenshots/slide.png" width="320" alt="HOME with WALK on SLIDE: the barber pole and the notes sliding up"></p>
 
 On the left, **a nautilus**: a spiral that makes **one turn an octave**, the key at the top. Every partial of every voice
 is a **pearl** on it, at its note's angle, as big as the window lets it be loud. A voice's eight partials lie on one
@@ -106,6 +106,8 @@ High up, the overtones fade by themselves, so nothing turns harsh or aliases.
 
 ## ENV: the envelope
 
+<p align="center"><img src="screenshots/env.png" width="320" alt="The ENV page: the envelope's shape and the held notes as bars"></p>
+
 | Knob | | |
 | --- | --- | --- |
 | 1 | **ATTACK** | 5 ms .. 20 s |
@@ -116,6 +118,8 @@ High up, the overtones fade by themselves, so nothing turns harsh or aliases.
 The bars on the right of the picture are the voices now.
 
 ## LFO
+
+<p align="center"><img src="screenshots/lfo.png" width="320" alt="The LFO page: the wave on TIDE"></p>
 
 | Knob | | |
 | --- | --- | --- |
@@ -163,6 +167,8 @@ With the ARP on, the SEQ's note goes to the arp.
 
 ## FX
 
+<p align="center"><img src="screenshots/fx.png" width="320" alt="The FX page: the shell into DRY, ECHO, HALL and SHIMMER"> <img src="screenshots/fx2.png" width="320" alt="FX 2: FEEDBACK, HALL SIZE, DRY and RISE"></p>
+
 | Knob | FX | FX 2 (FX pressed again) |
 | --- | --- | --- |
 | 1 | **ECHO** | **FEEDBACK**: how long the echoes go on |
@@ -173,6 +179,8 @@ With the ARP on, the SEQ's note goes to the arp.
 The three run side by side (in parallel), each hearing the voices on its own.
 
 ## GLO
+
+<p align="center"><img src="screenshots/glo.png" width="320" alt="The GLO page: the key and scale on a keyboard"> <img src="screenshots/glo2.png" width="320" alt="GLO 2: MIDI CH and SYNC"></p>
 
 | Knob | GLO | GLO 2 (GLO pressed again) |
 | --- | --- | --- |
